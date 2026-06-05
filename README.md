@@ -64,8 +64,9 @@ const personalProjects = [
 
 <div align="center" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
 
-  <img src="https://lanyard.kyrie25.dev/api/757061413830131712?imgStyle=circle&animatedDecoration=true&hideProfile=false&showBanner=animated&bannerFilter=blur(5px)%20brightness(0.2)%20contrast(1.2)&gradient=6a11cb-2575fc&waveColor=transparent&waveSpotifyColor=transparent&borderRadius=20px&hideNameplate=true&hideClan=true" alt=":3" />
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31oe6sj7bqnvrncbz5gktxc6pfmi&cover_image=false&theme=default&show_offline=true&background_color=0d0d0d&interchange=false&bar_color=6a11cb&bar_color_cover=true" width="420"/>
+  <img src="https://lanyard.kyrie25.dev/api/757061413830131712?imgStyle=circle&animatedDecoration=true&hideProfile=false&showBanner=animated&bannerFilter=blur(5px)%20brightness(0.2)%20contrast(1.2)&gradient=6a11cb-2575fc&waveColor=transparent&waveSpotifyColor=transparent&borderRadius=20px&hideNameplate=false&hideClan=false" alt="Discord Profile" />
+  
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31oe6sj7bqnvrncbz5gktxc6pfmi&cover_image=false&theme=default&show_offline=true&background_color=0d0d0d&interchange=false&bar_color=6a11cb&bar_color_cover=true" width="420" alt="Spotify" />
 
 </div>
 
