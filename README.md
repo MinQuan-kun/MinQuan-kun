@@ -87,12 +87,8 @@ Not an expert in everything — just someone who likes learning new things and b
 <div align="center">
 
 <a href="https://discord.com/users/757061413830131712">
-  <img src="https://lanyard.kyrie25.dev/api/757061413830131712?imgStyle=circle&animatedDecoration=true&hideProfile=false&showBanner=animated&bannerFilter=blur(5px)%20brightness(0.2)%20contrast(1.2)&gradient=6a11cb-2575fc&waveColor=transparent&waveSpotifyColor=transparent&borderRadius=20px&hideNameplate=false&hideClan=false" alt="Discord Profile" />
+  <img src="https://lanyard.cnrad.dev/api/757061413830131712?theme=dark&bg=1a1b27&animated=true&animatedDecoration=true&borderRadius=20px" alt="Discord Profile" />
 </a>
-
-<br/>
-
-[![Discord](https://img.shields.io/badge/Discord-757061413830131712-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/757061413830131712)
 
 </div>
 
