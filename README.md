@@ -8,8 +8,6 @@
 
 <sub>🇻🇳 From HCMUE with love ❤️‍🩹 — <em>"Tất cả đều là anh em, hòa đồng, vui vẻ"</em></sub>
 
-<br/><br/>
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%7C+Next.js+%C2%B7+.NET+%C2%B7+Flutter;Interactive+3D+Web+%26+Virtual+OS+(IKKUN.OS);Exploring+Game+Development+with+Unity+%26+C%23;HCMUE+IT+Student+%C2%B7+Learn%2C+build%2C+break%2C+repeat." alt="Typing SVG" />
 
 <br/>
