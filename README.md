@@ -75,16 +75,15 @@ Sinh viên CNTT tại **ĐH Sư phạm TP.HCM (HCMUE)**, đam mê biến những
 | **Workspace**<br/><sub>`IKKUN.OS`</sub> | Không gian làm việc 3D tương tác & hệ điều hành ảo phong cách Windows với anime cel-shading | `Next.js 16` `Three.js` `TypeScript` `Tailwind v4` | [Repo](https://github.com/MinQuan-kun/Workspace)<br/>[Demo](https://ikkun-workspace.vercel.app/) |
 | **Ciname Galyxa** | Nền tảng đặt vé xem phim trực tuyến, chọn ghế real-time & trang quản trị rạp phim | `Next.js 16` `Express` `MongoDB` `JWT` | [Repo](https://github.com/MinQuan-kun/Ciname_Galyxa)<br/>[Demo](https://ciname-galyxa.onrender.com) |
 | **TodoApp**<br/><sub>`AI-Powered`</sub> | Ứng dụng quản lý công việc tích hợp trợ lý Gemini AI, Redis caching & Docker Compose | `React` `Node.js` `MongoDB` `Redis` `Docker` | [Repo](https://github.com/MinQuan-kun/TodoApp)<br/>[Demo](https://todoapp-ozbt.onrender.com) |
-| **OOP Lookup System** | Hệ thống tra cứu kiến thức Lập trình Hướng đối tượng tích hợp AI hỏi đáp | `Next.js 16` `Express` `MongoDB` `Gemini AI` | [Repo](https://github.com/MinQuan-kun/OOP-LOOKUP-SYSTEM) |
-| **QLNetAppMobile** | App di động quản lý phòng máy (Cyber Gaming) kết nối REST API xây dựng trên .NET 9 | `Flutter` `Dart` `.NET 9` `SQL Server` | [Mobile](https://github.com/MinQuan-kun/QLNetAppMobile)<br/>[.NET API](https://github.com/MinQuan-kun/API-NET) |
+| **MiraiStore**<br/><sub>`Website`</sub> | Website lưu trữ và tải game| `Laravel` `Php` `MongoDB` `Cloudinary` `Docker` | [Repo](https://github.com/MinQuan-kun/Shop_game)<br/>[Demo](https://mirai-store-pzz3.onrender.com/) |
 
 <details>
 <summary>🎮 <b>More Projects — Game Dev, CI/CD & Portfolio</b></summary>
 <br/>
 
-- **2D Platformer** — Game platformer 2D với Unity & C# (vật lý, animation, hệ thống máu): [Repo](https://github.com/MinQuan-kun/2D_PlatFormer) · [Play WebGL](https://gamebeta2d.netlify.app)
+- **2D Platformer** — Game platformer 2D với Unity & C# (vật lý, animation, hệ thống máu): [Play WebGL](https://gamebeta2d.netlify.app)
 - **Shinobi** — Dự án game platformer 2D trên Unity 6: [Repo](https://github.com/MinQuan-kun/Shinobi)
-- **Jenkins-CICD-AspNet** — Pipeline CI/CD tự động cho ứng dụng ASP.NET Core: [Repo](https://github.com/MinQuan-kun/Jenkins-CICD-AspNet)
+- **Goblin Revenge** — Trò chơi hành động đi cảnh 2D (Beat 'em up) kết hợp bàn cờ (Boardgame) dành cho một người chơi trên Windows, phát triển bằng Unity 6 (6000.6.0f1): [Play WebGL](https://peaceful-taiyaki-02b168.netlify.app/)
 - **Portfolio** — Trang CV cá nhân song ngữ Anh/Việt kèm chế độ 8-Bit: [Repo](https://github.com/MinQuan-kun/Portfolio)
 
 </details>
