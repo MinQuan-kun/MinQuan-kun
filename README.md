@@ -70,10 +70,10 @@ Sinh viên CNTT tại **ĐH Sư phạm TP.HCM (HCMUE)**, đam mê biến những
 
 | Project | Highlight | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Workspace**<br/><sub>`IKKUN.OS`</sub> | Không gian làm việc 3D tương tác & hệ điều hành ảo phong cách Windows với anime cel-shading | `Next.js 16` `Three.js` `TypeScript` `Tailwind v4` | [Repo](https://github.com/MinQuan-kun/Workspace)<br/>[Demo](https://ikkun-workspace.vercel.app/) |
-| **Ciname Galyxa** | Nền tảng đặt vé xem phim trực tuyến, chọn ghế real-time & trang quản trị rạp phim | `Next.js 16` `Express` `MongoDB` `JWT` | [Repo](https://github.com/MinQuan-kun/Ciname_Galyxa)<br/>[Demo](https://ciname-galyxa.onrender.com) |
-| **TodoApp**<br/><sub>`AI-Powered`</sub> | Ứng dụng quản lý công việc tích hợp trợ lý Gemini AI, Redis caching & Docker Compose | `React` `Node.js` `MongoDB` `Redis` `Docker` | [Repo](https://github.com/MinQuan-kun/TodoApp)<br/>[Demo](https://todoapp-ozbt.onrender.com) |
-| **MiraiStore**<br/><sub>`Website`</sub> | Website lưu trữ và tải game| `Laravel` `Php` `MongoDB` `Cloudinary` `Docker` | [Repo](https://github.com/MinQuan-kun/Shop_game)<br/>[Demo](https://mirai-store-pzz3.onrender.com/) |
+| **Workspace**<br/><sub>`IKKUN.OS`</sub> | Không gian làm việc 3D tương tác & hệ điều hành ảo phong cách Windows với anime cel-shading | `Next.js 16` `Three.js` `TypeScript` `Tailwind v4` | [Demo](https://ikkun-workspace.vercel.app/) |
+| **Ciname Galyxa** | Nền tảng đặt vé xem phim trực tuyến, chọn ghế real-time & trang quản trị rạp phim | `Next.js 16` `Express` `MongoDB` `JWT` | [Demo](https://ciname-galyxa.onrender.com) |
+| **TodoApp**<br/><sub>`AI-Powered`</sub> | Ứng dụng quản lý công việc tích hợp trợ lý Gemini AI | `Rust` `Cloudflare D1` `TailwindCSS` | [Demo](https://todoapp-rust.minquan-kun.workers.dev) |
+| **MiraiStore**<br/><sub>`Website`</sub> | Website lưu trữ và tải game| `Laravel` `Php` `MongoDB` `Cloudinary` `Docker` | [Demo](https://mirai-store-pzz3.onrender.com/) |
 
 <details>
 <summary>🎮 <b>More Projects — Game Dev, CI/CD & Portfolio</b></summary>
