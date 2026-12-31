@@ -14,6 +14,8 @@
 
 <p align="center"><a href="https://ikkun-workspace.vercel.app/"><img src="https://img.shields.io/badge/3D_Workspace-IKKUN.OS-8B5CF6?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D Workspace" /></a> <a href="https://www.linkedin.com/in/nguy%E1%BB%85n-h%E1%BB%AFu-minh-qu%C3%A2n-92206139b"><img src="https://img.shields.io/badge/LinkedIn-Minh_Quan-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:minquan2705@gmail.com"><img src="https://img.shields.io/badge/Gmail-minquan2705-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://discord.com/users/757061413830131712"><img src="https://img.shields.io/badge/Discord-ik__kun-A78BFA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a></p>
 
+[Portfolio](https://minquan-kun.github.io/Portfolio/) · [CV](https://minquan-kun.github.io/MyCV/)
+
 </div>
 
 ---
@@ -23,7 +25,7 @@
 <img align="right" width="265" src="https://media1.tenor.com/m/A96pMmBVptIAAAAC/denia-denia-wuwa.gif" alt="Denia About" />
 
 ```yaml
-name: Nguyen Huu Minh Quan
+name: Nguyễn Hữu Minh Quân
 alias: Ikkun
 education: HCMUE — Information Technology (2023–2027)
 research:
@@ -31,16 +33,17 @@ research:
   - 3rd Prize — Student Scientific Research (2023–2024)
 
 focus:
-  - Full-Stack Web (Next.js / Express / .NET 9)
+  - Full-Stack Web (Next.js / React / .NET / Rust)
   - Interactive 3D & UI Engineering (Three.js)
-  - Cross-Platform Mobile (Flutter) & Game Dev (Unity)
+  - Cross-Platform Apps (Tauri / Flutter)
+  - Game Development (Unity / C#)
 
 mindset: "Learn, build, break, repeat."
 ```
 
-Sinh viên CNTT tại **ĐH Sư phạm TP.HCM (HCMUE)**, đam mê biến những ý tưởng ngẫu hứng thành sản phẩm chạy thật — từ hệ thống web full-stack, app di động đến không gian 3D tương tác và game 2D.
+Sinh viên CNTT tại **ĐH Sư phạm TP.HCM (HCMUE)**, đam mê biến những ý tưởng ngẫu hứng thành sản phẩm chạy thật — từ hệ thống web full-stack, ứng dụng đa nền tảng đến không gian 3D tương tác và game 2D. Các dự án gần đây tập trung vào công cụ học tập, quản lý công việc và thư viện dự án cá nhân.
 
-> 📄 **Publication:** [TNU Journal of Science & Technology](https://doi.org/10.34238/tnu-jst.12614) · Not an expert in everything — just someone who likes building, breaking, and learning along the way.
+> 📄 Bài báo nghiên cứu tại [TNU Journal of Science & Technology](https://doi.org/10.34238/tnu-jst.12614).
 
 <br clear="both"/>
 
@@ -70,19 +73,24 @@ Sinh viên CNTT tại **ĐH Sư phạm TP.HCM (HCMUE)**, đam mê biến những
 
 | Project | Highlight | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Workspace**<br/><sub>`IKKUN.OS`</sub> | Không gian làm việc 3D tương tác & hệ điều hành ảo phong cách Windows với anime cel-shading | `Next.js 16` `Three.js` `TypeScript` `Tailwind v4` | [Demo](https://ikkun-workspace.vercel.app/) |
-| **Ciname Galyxa** | Nền tảng đặt vé xem phim trực tuyến, chọn ghế real-time & trang quản trị rạp phim | `Next.js 16` `Express` `MongoDB` `JWT` | [Demo](https://ciname-galyxa.onrender.com) |
-| **TodoApp**<br/><sub>`AI-Powered`</sub> | Ứng dụng quản lý công việc tích hợp trợ lý Gemini AI | `Rust` `Cloudflare D1` `TailwindCSS` | [Demo](https://todoapp-rust.minquan-kun.workers.dev) |
-| **MiraiStore**<br/><sub>`Website`</sub> | Website lưu trữ và tải game| `Laravel` `Php` `MongoDB` `Cloudinary` `Docker` | [Demo](https://mirai-store-pzz3.onrender.com/) |
+| **Mirai Store**<br/><sub>`Website`</sub> | Website lưu trữ và tải game | `Laravel` `PHP` `MongoDB` `Cloudinary` `Docker` | [Demo](https://mirai-store-pzz3.onrender.com/) · [GitHub](https://github.com/MinQuan-kun/shop_game) |
+| **MikuTodo**<br/><sub>`Web · Windows · Android`</sub> | Quản lý công việc với lịch tuần kéo thả, việc lặp lại và trợ lý Gemini. Bản Windows hỗ trợ làm việc ngoại tuyến, đồng bộ hai chiều | `Rust` `React 19` `Tauri v2` `SQLite` `Workers / D1` | [Demo](https://todoapp-rust.minquan-kun.workers.dev/) · [GitHub](https://github.com/MinQuan-kun/MikuTodo) · [Releases](https://github.com/MinQuan-kun/MikuTodo/releases) |
+| **Ikkun Workspace**<br/><sub>`IKKUN.OS`</sub> | Phòng làm việc 3D tương tác với hai màn hình IkkunOS, cửa sổ ứng dụng, thanh tác vụ và điều khiển camera trên máy tính, điện thoại | `Next.js 16` `Three.js` `TypeScript` `Tailwind v4` | [Demo](https://ikkun-workspace.vercel.app/) · [GitHub](https://github.com/MinQuan-kun/Workspace) |
+| **Bunny Adventure**<br/><sub>`WebGL · Windows`</sub> | Game đi cảnh 4 màn với nhảy đôi, bệ di động, checkpoint và lưu thành tích. Hỗ trợ bàn phím và điều khiển cảm ứng | `Unity 6` `C#` | [Play / Download](https://lkkun.itch.io/bunny-adventure) · [GitHub](https://github.com/MinQuan-kun/Bunny-Adventure) |
+| **Goblin's Revenge**<br/><sub>`2D Action · Board Game`</sub> | Game hành động đi cảnh kết hợp bàn cờ chiến thuật, tung xúc xắc, dùng thẻ và thu thập đá nguyên tố | `Unity 6` `C#` | [Play / Download](https://lkkun.itch.io/goblins-revenge) |
+| **UsagiMon**<br/><sub>`Hiệp khách linh thú`</sub> | RPG thu phục linh thú với chiến đấu theo lượt 3v3, đội hình 6 thành viên, hệ ngũ hành, khám phá và nhiệm vụ. Hỗ trợ Việt/Anh và lưu tiến trình | `Unity 6` `C#` `URP 2D` | [Play / Download](https://lkkun.itch.io/usagimon) |
+| **HCMUE Journey**<br/><sub>`Staging · Đang phát triển`</sub> | Quản lý điểm, tính GPA theo quy chế HCMUE, lưu minh chứng rèn luyện, chia sẻ tài liệu học phần và portfolio cá nhân với tùy chọn quyền riêng tư | `Next.js 16` `.NET 10` `GraphQL` `MongoDB` `S3` | Đang phát triển |
+| **Stagebox**<br/><sub>`Đã có bản Windows · Đang nâng cấp`</sub> | Thư viện dự án cá nhân với nhập kho GitHub, gắn thư mục, quản lý phiên bản, chạy web/game/CLI và theo dõi nhật ký. Đang tiếp tục cải thiện | `Rust` `Axum` `Tokio` `redb` `WebView2` | Đã có bản phát hành Windows |
+| **GameNode Learn**<br/><sub>`Staging`</sub> | Học Unity 2D/C# bằng tiếng Việt qua 7 khóa, 26 bài, 78 bài tập lập trình, 26 câu dự đoán và 78 câu quiz. Có phản hồi trực quan, học ở chế độ khách và đồng bộ tiến độ bài chính/quiz khi đăng nhập | `React 19` `Rust / WASM` `CodeMirror` `React Flow` `Workers / D1` | [Demo (Staging)](https://gamenode-learn-staging.minquan-kun.workers.dev/) |
 
 <details>
-<summary>🎮 <b>More Projects — Game Dev, CI/CD & Portfolio</b></summary>
+<summary>🎮 <b>More Projects — Games & Web Apps</b></summary>
 <br/>
 
-- **2D Platformer** — Game platformer 2D với Unity & C# (vật lý, animation, hệ thống máu): [Play WebGL](https://gamebeta2d.netlify.app)
-- **Shinobi** — Dự án game platformer 2D trên Unity 6: [Repo](https://github.com/MinQuan-kun/Shinobi)
-- **Goblin Revenge** — Trò chơi hành động đi cảnh 2D (Beat 'em up) kết hợp bàn cờ (Boardgame) dành cho một người chơi trên Windows, phát triển bằng Unity 6 (6000.6.0f1): [Play WebGL](https://peaceful-taiyaki-02b168.netlify.app/)
-- **Portfolio** — Trang CV cá nhân song ngữ Anh/Việt kèm chế độ 8-Bit: [Repo](https://github.com/MinQuan-kun/Portfolio)
+- **Ciname Galyxa** — Nền tảng đặt vé xem phim trực tuyến với chọn ghế và trang quản trị rạp phim. Dùng Next.js, Express và MongoDB. [Demo](https://ciname-galyxa.onrender.com) · [GitHub](https://github.com/MinQuan-kun/ciname_galyxa)
+- **2D Platformer** — Game platformer 2D với Unity & C#, có vật lý, animation và hệ thống máu. [Play WebGL](https://gamebeta2d.netlify.app)
+- **Shinobi** — Dự án game platformer 2D trên Unity 6.
+- **Portfolio** — Portfolio song ngữ Việt/Anh với bộ lọc dự án, tùy chọn giao diện và chế độ 8-bit. [Website](https://minquan-kun.github.io/Portfolio/) · [GitHub](https://github.com/MinQuan-kun/Portfolio)
 
 </details>
 
